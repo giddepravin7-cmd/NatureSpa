@@ -1,0 +1,42 @@
+<section class="services-hair-section">
+  <div class="container">
+
+    <!-- Decorative Heading -->
+    <div class="headline">
+      <div class="line"></div>
+      <h2>SERVICES - HAIR</h2>
+      <div class="line"></div>
+    </div>
+
+    <!-- WOMEN HAIR CATEGORY -->
+    <h3 class="category-title">WOMEN'S HAIR</h3>
+    <div class="services-grid">
+      <div class="service-card" *ngFor="let service of womensHair; let i = index">
+        <img [src]="service.image" [alt]="service.title">
+        <h4>{{ service.title }}</h4>
+        <button class="know-more-btn" (click)="toggleInfo('women', i)">
+          KNOW MORE
+        </button>
+        <div class="extra-info" *ngIf="activeCategory === 'women' && activeIndex === i">
+          <p>{{ service.info }}</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEN HAIR CATEGORY -->
+    <h3 class="category-title">MEN'S HAIR</h3>
+    <div class="services-grid">
+      <div class="service-card" *ngFor="let service of mensHair; let i = index">
+        <img [src]="service.image" [alt]="service.title">
+        <h4>{{ service.title }}</h4>
+        <button class="know-more-btn" (click)="toggleInfo('men', i)">
+          KNOW MORE
+        </button>
+        <div class="extra-info" *ngIf="activeCategory === 'men' && activeIndex === i">
+          <p>{{ service.info }}</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>

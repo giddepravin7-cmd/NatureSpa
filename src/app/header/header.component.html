@@ -1,0 +1,72 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+  <div class="navbar-container">
+    <!-- Logo -->
+    <div class="navbar-brand">
+      <a href="/" class="logo">
+        <span class="logo-text">Nature Spa</span>
+      </a>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="navbar-menu desktop-menu">
+      <li class="navbar-item">
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" class="navbar-link">Home</a>
+      </li>
+      <li class="navbar-item dropdown">
+        <a routerLink="/services" routerLinkActive="active" class="navbar-link">Services</a>
+      </li>
+      <li class="navbar-item">
+        <a routerLink="/product" class="navbar-link">Products</a>
+      </li>
+      <li class="navbar-item">
+        <a routerLink="/gallery" class="navbar-link">Gallery</a>
+      </li>
+      <li class="navbar-item">
+        <a routerLink="/contact" class="navbar-link">Contact</a>
+      </li>
+    </ul>
+
+    <!-- Book Now Button -->
+     <div class="navbar-actions desktop-actions">
+       <button class="btn-book-now" (click)="onBookNow()">
+        Book Now
+      </button>
+    </div> 
+
+    <!-- Mobile Menu Toggle -->
+    <div class="mobile-menu-toggle" (click)="toggleMenu()">
+      <span class="hamburger-line" [class.active]="isMenuOpen"></span>
+      <span class="hamburger-line" [class.active]="isMenuOpen"></span>
+      <span class="hamburger-line" [class.active]="isMenuOpen"></span>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" [class.active]="isMenuOpen">
+      <ul class="mobile-menu-list">
+        <li class="mobile-menu-item">
+          <a href="/" class="mobile-menu-link" (click)="closeMenu()">Home</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="/" class="mobile-menu-link" (click)="closeMenu()">About</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="/" class="mobile-menu-link" (click)="closeMenu()">Services</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="/" class="mobile-menu-link" (click)="closeMenu()">Packages</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="/" class="mobile-menu-link" (click)="closeMenu()">Gallery</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="/" class="mobile-menu-link" (click)="closeMenu()">Contact</a>
+        </li>
+        <li class="mobile-menu-item">
+          <button class="btn-book-now mobile-book-btn" (click)="onBookNow(); closeMenu()">
+            Book Now
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

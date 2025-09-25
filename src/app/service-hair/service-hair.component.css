@@ -1,0 +1,123 @@
+.services-hair-section {
+  padding: 60px 20px;
+  font-family: 'Georgia', serif;
+  background: #fdfdfd;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Decorative Heading */
+.headline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.headline .line {
+  flex: 1;
+  height: 3px;
+  background: #000000;
+}
+
+.headline h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #222;
+  white-space: nowrap;
+}
+
+.category-title {
+  font-size: 1.8rem;
+  margin: 40px 0 20px;
+  text-align: center;
+  color: #5a7a3a;
+}
+
+/* Services Grid - 4 cards per row */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+  gap: 25px;
+}
+
+/* Service Card */
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.service-card h4 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.know-more-btn {
+  background: #5a7a3a;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background 0.3s ease;
+}
+
+.know-more-btn:hover {
+  background: #46602c;
+}
+
+.extra-info {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #555;
+  display: block;
+}
+
+/* Responsive Grid */
+@media screen and (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row for tablets */
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 card per row for mobiles */
+  }
+
+  .headline {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .headline h2 {
+    font-size: 1.5rem;
+  }
+
+  .category-title {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,17 @@
+<section class="gallery-section">
+  <div class="container">
+    <!-- Heading -->
+    <div class="headline">
+      <div class="line"></div>
+      <h2>Our Gallery</h2>
+      <div class="line"></div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+      <div class="gallery-item" *ngFor="let img of images">
+        <img [src]="img" alt="Nature Spa Gallery Image" />
+      </div>
+    </div>
+  </div>
+</section>

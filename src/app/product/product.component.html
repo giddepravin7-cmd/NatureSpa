@@ -1,0 +1,23 @@
+<section class="products-section">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="line"></span>
+      OUR LUXURIOUS PRODUCTS
+      <span class="line"></span>
+    </h2>
+    <p class="section-description">
+      We use the best luxurious products and advanced techniques to deliver exceptional results.
+      Our clients trust us for our commitment to quality and consistency in every treatment we offer.
+    </p>
+
+    <div class="brands-grid">
+      <div class="brand-card" *ngFor="let brand of brands">
+        <img [src]="brand.logo" [alt]="brand.name" class="brand-logo">
+        <h3 class="brand-name">{{ brand.name }}</h3>
+        <p class="brand-description">{{ brand.description }}</p>
+        <div class="product-list">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

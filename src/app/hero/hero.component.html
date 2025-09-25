@@ -1,0 +1,11 @@
+<section class="hero-slider">
+  <div class="slider-container">
+    <div class="slide" *ngFor="let image of heroImages; let i = index" [class.active]="i === currentSlide">
+      <img [src]="image" alt="Spa Image {{i+1}}">
+    </div>
+
+    <!-- Navigation arrows -->
+    <button class="prev" (click)="prevSlide()">&#10094;</button>
+    <button class="next" (click)="nextSlide()">&#10095;</button>
+  </div>
+</section>
